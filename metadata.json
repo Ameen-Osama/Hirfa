@@ -1,0 +1,9 @@
+{
+  "name": "Hirfa - Sudanese Craftsman Marketplace",
+  "description": "A comprehensive marketplace for finding and hiring skilled craftsmen in Sudan, featuring negotiation, payments, and AI-powered image tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
